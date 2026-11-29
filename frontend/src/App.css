@@ -1,0 +1,106 @@
+/* ---------- Page layout ---------- */
+.page {
+  text-align: left;
+  padding: 0 32px 32px;
+}
+
+.page h1 {
+  margin: 24px 0;
+}
+
+/* ---------- Top navigation ---------- */
+.nav {
+  display: flex;
+  gap: 8px;
+  padding: 12px 32px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ---------- Search box ---------- */
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search label {
+  color: var(--text-h);
+}
+
+.search .ui-input {
+  width: 260px;
+  max-width: 100%;
+}
+
+/* ---------- Offices table ---------- */
+.office-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+.office-table th,
+.office-table td {
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.office-table th {
+  background: var(--code-bg);
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.office-table td {
+  color: var(--text-h);
+}
+
+.office-table tbody tr:hover {
+  background: var(--social-bg);
+}
+
+.office-table th:first-child,
+.office-table td:first-child {
+  width: 60px;
+}
+
+.office-table th:last-child,
+.office-table td:last-child {
+  width: 180px;
+}
+
+.office-table td:last-child {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.office-table .table-message {
+  text-align: center;
+  color: var(--text);
+  padding: 24px;
+}
+
+.office-table .table-message.error {
+  color: #c0392b;
+}
+
+/* ---------- Save office form ---------- */
+.office-form {
+  display: grid;
+  grid-template-columns: max-content 220px;
+  gap: 8px 16px;
+  align-items: center;
+}
+
+.office-form .ui-input {
+  width: 220px;
+  max-width: 100%;
+}
+
+.office-form div {
+  grid-column: 1 / -1;
+  margin-top: 4px;
+}

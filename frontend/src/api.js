@@ -1,2 +1,4 @@
-// Address of the Spring Boot backend (server.port=1014 in application.properties)
-export const OFFICES_API = 'http://localhost:1014/api/offices'
+const configuredApiUrl = import.meta.env.VITE_OFFICES_API
+
+export const OFFICES_API =
+  (configuredApiUrl || 'http://localhost:1014/api/offices').replace(/\/$/, '')
